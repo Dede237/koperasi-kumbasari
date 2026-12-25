@@ -2,9 +2,12 @@
 
 :root {
   --color-primary: #075E54;
+  --color-primary-gradient: #0FC4AF;
   --color-accent: #E67E22;
   --color-background: #FFF8F0;
   --color-text: #2C2C2A;
+  --background-error: #FEF2F2;
+  --text-error: #DC2626;
   --font-heading: var(--font-poppins);
   --font-body: var(--font-inter);
 }
@@ -55,8 +58,20 @@ body {
   font-family: var(--font-body);
 }
 
+.bg-error {
+  background-color: var(--background-error);
+}
+
+.text-error {
+  color: var(--text-error);
+}
+
 .navbar-padding {
   @apply px-4 md:px-15 lg:px-20 xl:px-20 2xl:px-60
+}
+
+.navbar-admin-padding {
+  @apply px-10
 }
 
 .section-padding {

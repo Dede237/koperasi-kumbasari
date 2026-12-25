@@ -1,18 +1,15 @@
 import { Poppins, Inter } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer/Footer";
-import KontakWA from "@/components/KontakWA";
 
 const poppins = Poppins({
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
   subsets: ["latin"],
-  variable: "--font-poppins"
+  variable: "--font-poppins",
 });
 
 const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-inter"
+  variable: "--font-inter",
 });
 
 export const metadata = {
@@ -29,13 +26,8 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${inter.variable} ${poppins.variable} h-full antialiased`}
     >
-      <body
-        className="min-h-full flex flex-col bg-light text-dark"
-      >
-        <Navbar />
+      <body className="min-h-full flex flex-col bg-light text-dark">
         {children}
-        <KontakWA/>
-        <Footer/>
       </body>
     </html>
   );
