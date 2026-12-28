@@ -629,10 +629,7 @@ export default function ReminderAngsuranPage() {
                 </th>
                 <th className="w-6/60 border-2 border-[#2C2C2A] py-2">No Hp</th>
                 <th className="w-8/60 border-2 border-[#2C2C2A] py-2">
-                  Total Realisasi
-                </th>
-                <th className="w-8/60 border-2 border-[#2C2C2A] py-2">
-                  Angsuran Pokok
+                  Sisa Pinjaman
                 </th>
                 <th className="w-5/60 border-2 border-[#2C2C2A] py-2">
                   Tanggal Realisasi
@@ -669,10 +666,7 @@ export default function ReminderAngsuranPage() {
                     {item.telp}
                   </td>
                   <td className="border-2 border-[#2C2C2A] px-2">
-                    {formatRupiah(item.realisasi)}
-                  </td>
-                  <td className="border-2 border-[#2C2C2A] px-2">
-                    {formatRupiah(item.ang_pokok)}
+                    {formatRupiah(item.sisa_pinjaman)}
                   </td>
                   <td className="border-2 border-[#2C2C2A] px-2">
                     {formatTanggalAngka(item.t_real)}
